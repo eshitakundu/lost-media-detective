@@ -1,0 +1,38 @@
+{
+ "system": "pyterrier-bm25, TREC 2025 ToT organisers' baseline",
+ "run_sha256": "8bd2f673f3f80eec933a2ee89ac10952aa0f1226203f8ec5d77ceb738853d2e8",
+ "paper_mrr": 0.1114,
+ "paper_mrr_reproduced": true,
+ "all_622_queries": {
+  "n": 622,
+  "mrr@1000": 0.1114,
+  "mrr@10": 0.1064,
+  "hit@1": 0.0788,
+  "hit@5": 0.1399,
+  "hit@10": 0.1736
+ },
+ "our_60": {
+  "n": 60,
+  "mrr@1000": 0.1112,
+  "mrr@10": 0.1062,
+  "hit@1": 0.05,
+  "hit@5": 0.1833,
+  "hit@10": 0.2
+ },
+ "our_60_nist": {
+  "n": 40,
+  "mrr@1000": 0.1372,
+  "mrr@10": 0.1313,
+  "hit@1": 0.075,
+  "hit@5": 0.225,
+  "hit@10": 0.225
+ },
+ "our_60_ms-tot": {
+  "n": 20,
+  "mrr@1000": 0.0593,
+  "mrr@10": 0.0563,
+  "hit@1": 0,
+  "hit@5": 0.1,
+  "hit@10": 0.15
+ }
+}
