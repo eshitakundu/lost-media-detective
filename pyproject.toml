@@ -1,13 +1,33 @@
 [project]
-name = "agent-observability-lab"
+name = "lost-media-detective"
 version = "0.1.0"
-description = "Add your description here"
+description = "Turns a vague memory of a video, film or show into ranked candidates with evidence, or says \"not found yet\""
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
+    "httpx>=0.28.1",
     "langchain>=1.4.3",
     "langchain-openrouter>=0.2.9",
     "langgraph>=1.2.12",
     "langsmith>=0.14.3",
+    "mcp>=2.3.0",
     "python-dotenv>=1.2.4",
+    "tavily-python>=0.8.5",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+extend-select = ["I", "B", "UP"]
