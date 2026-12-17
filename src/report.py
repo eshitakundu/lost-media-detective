@@ -38,7 +38,7 @@ def render(investigation: Investigation, colour: bool) -> str:
 
     def field(label: str, values: list[str], code: str = "") -> None:
         if text := ", ".join(filter(None, map(clean, values))):
-            line = f"  {label + ':':<14}{text}"
+            line = f"  {label + ':':<15}{text}"
             lines.append(paint(line, code) if code else line)
 
     def section(title: str) -> None:
