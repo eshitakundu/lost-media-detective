@@ -64,7 +64,7 @@ def test_match_shows_evidence_but_no_score():
     text = render(make(), colour=False)
     assert "POSSIBLE MATCH" in text
     assert "1994 to 1999" in text
-    assert "Uncertain:    maybe a blue dog" in text
+    assert "Uncertain:     maybe a blue dog" in text
     assert "blue dog cartoon 1990s" in text
     assert "https://example.org/5" in text and "https://example.org/6" not in text
     assert "matched:     dog" in text
