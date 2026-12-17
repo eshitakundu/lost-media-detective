@@ -9,9 +9,9 @@
 {"id": "t01", "split": "test", "memory": "videos made to look like a local tv station at night getting hijacked, emergency messages telling you not to look at the moon", "gold": ["Local 58"]}
 {"id": "t02", "split": "test", "memory": "found footage of someone with a camera lost in endless empty yellow office rooms with buzzing lights, made by a teenager I think, around 2022", "gold": ["Backrooms (web series)", "The Backrooms (web series)", "The Backrooms"]}
 {"id": "t03", "split": "test", "memory": "website with flash cartoons from like 2002, a guy in a wrestling mask answers emails on an old computer", "gold": ["Homestar Runner", "Strong Bad", "Strong Bad Email"]}
-{"id": "t04", "split": "test", "memory": "looping flash animation where animals do exercises to a repetitive song and then a mushroom and a snake show up", "gold": ["Badger Badger Badger"]}
-{"id": "t05", "split": "test", "memory": "two animated llamas talking in a house and one of them keeps killing people and acting like it's no big deal", "gold": ["Llamas with Hats", "FilmCow", "Jason Steele"]}
-{"id": "t06", "split": "test", "memory": "talking fruit in a kitchen with human mouths, one of them keeps making bad jokes and laughing until somebody gets chopped with a knife", "gold": ["The Annoying Orange", "Annoying Orange"]}
+{"id": "t04", "split": "test", "memory": "looping flash animation where animals do exercises to a repetitive song and then a mushroom and a snake show up", "gold": ["Badgers (animation)", "Badger Badger Badger"]}
+{"id": "t05", "split": "test", "memory": "two animated llamas talking in a house and one of them keeps killing people and acting like it's no big deal", "gold": ["Llamas with Hats", "FilmCow", "Jason Steele (animator)"]}
+{"id": "t06", "split": "test", "memory": "talking fruit in a kitchen with human mouths, one of them keeps making bad jokes and laughing until somebody gets chopped with a knife", "gold": ["Annoying Orange", "The Annoying Orange"]}
 {"id": "t07", "split": "test", "memory": "teenage girl doing webcam vlogs in her bedroom in 2006, everyone believed she was real but she was an actress, something about her parents' religion", "gold": ["Lonelygirl15"]}
 {"id": "t08", "split": "test", "memory": "online musical about a wannabe supervillain with a video blog who likes a girl from the laundromat, came out around 2008", "gold": ["Dr. Horrible's Sing-Along Blog"]}
 {"id": "t09", "split": "test", "memory": "really short random animated jokes with simple white characters, one kid says he likes trains and gets hit by one", "gold": ["Asdfmovie", "TomSka"]}
@@ -21,9 +21,9 @@
 {"id": "t13", "split": "test", "memory": "comedy series made inside a video game, soldiers in coloured armour standing around in a canyon arguing about why they're there", "gold": ["Red vs. Blue"]}
 {"id": "t14", "split": "test", "memory": "fake allergy medicine advert that turns into a horror film about a mother and her double, starts with wildlife footage, shown at like 4am", "gold": ["Unedited Footage of a Bear"]}
 {"id": "t15", "split": "test", "memory": "internet horror story with gameplay clips of a haunted zelda cartridge bought at a yard sale, a creepy statue follows him", "gold": ["Ben Drowned"]}
-{"id": "t16", "split": "test", "memory": "tv broadcast in chicago got interrupted in the 80s by someone in a rubber mask with a wobbling metal background", "gold": ["Max Headroom signal hijacking", "Max Headroom signal hijacking incident"]}
+{"id": "t16", "split": "test", "memory": "tv broadcast in chicago got interrupted in the 80s by someone in a rubber mask with a wobbling metal background", "gold": ["Max Headroom signal hijackings", "Max Headroom signal hijacking"]}
 {"id": "t17", "split": "test", "memory": "clay animated short with no dialogue, a worker in a grey factory world invents goggles that make everything look happy, late 90s", "gold": ["More (1998 film)"]}
-{"id": "t18", "split": "test", "memory": "old sesame street cartoon where a girl in bed sees animals in the cracks on her wall and a scary crack face, nobody could find it for years", "gold": ["Cracks (Sesame Street)", "Cracks (film)"]}
+{"id": "t18", "split": "test", "memory": "old sesame street cartoon where a girl in bed sees animals in the cracks on her wall and a scary crack face, nobody could find it for years", "gold": ["Cracks (1975 film)"]}
 {"id": "t19", "split": "test", "memory": "some animation I watched as a kid, it was kind of sad and had music", "gold": []}
 {"id": "t20", "split": "test", "memory": "puppet weather forecaster from a norwegian web channel who predicts which neighbours will lose their shadows", "gold": []}
 {"id": "t21", "split": "test", "memory": "a vlog where somebody goes to a shop and buys something weird, 2010s probably", "gold": []}

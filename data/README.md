@@ -4,7 +4,7 @@
 |---|---|
 | `benchmark.jsonl` | 80 real "what was that called?" questions from TREC, each with a known Wikipedia page as the answer |
 | `cases.jsonl` | Cases written by hand for this project, including some with no answer (`"gold": []`) |
-| `recordings/` | Saved searches and model replies, so a run can be repeated with no keys or network |
+| `recordings/` | Made when you run the evaluation: saved searches and model replies, so a run can be repeated with no keys or network. None are published yet |
 | `results/` | Scores for each run, row by row |
 | `results/reference.json` | Scores of the TREC organisers' BM25 run on our 60 test questions |
 
